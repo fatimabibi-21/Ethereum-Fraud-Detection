@@ -1,0 +1,6 @@
+{
+  "name": "Ethereum Guard & Fraud Detection SOC",
+  "description": "An autonomous real-time Security Operations Center (SOC) for Ethereum blockchain. Integrates automated background transaction scanning, deep AI forensics, and intelligent risk scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
